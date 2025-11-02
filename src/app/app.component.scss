@@ -1,0 +1,17 @@
+.app-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.welcome-card {
+  margin-top: 2rem;
+  
+  mat-card-content {
+    p {
+      margin: 1rem 0;
+      color: rgba(0, 0, 0, 0.87);
+      line-height: 1.6;
+    }
+  }
+}
